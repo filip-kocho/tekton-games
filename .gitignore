@@ -1,0 +1,4 @@
+# Play copies of the games: downloaded and built by the launcher (tools/build-games.mjs)
+games/
+node_modules/
+*.log

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="75%"><stop offset="0" stop-color="#1f2f6b"/><stop offset="1" stop-color="#070a1f"/></radialGradient>
+    <linearGradient id="die" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9ff0ff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <g fill="none" stroke-width="5" stroke-linecap="round">
+    <ellipse cx="128" cy="128" rx="100" ry="36" stroke="#5ad1ff" filter="url(#glow)" opacity=".7"/>
+    <ellipse cx="128" cy="128" rx="100" ry="36" stroke="#5ad1ff"/>
+    <ellipse cx="128" cy="128" rx="100" ry="36" stroke="#c48cff" transform="rotate(60 128 128)"/>
+    <ellipse cx="128" cy="128" rx="100" ry="36" stroke="#ff7ad9" transform="rotate(-60 128 128)"/>
+  </g>
+  <rect x="96" y="96" width="64" height="64" rx="14" fill="url(#die)" transform="rotate(18 128 128)"/>
+  <g fill="#0b1030" transform="rotate(18 128 128)">
+    <circle cx="112" cy="112" r="6.5"/><circle cx="128" cy="128" r="6.5"/><circle cx="144" cy="144" r="6.5"/>
+  </g>
+  <circle cx="226" cy="128" r="9" fill="#5ad1ff"/><circle cx="78" cy="41" r="9" fill="#c48cff"/><circle cx="78" cy="215" r="9" fill="#ff7ad9"/>
+</svg>

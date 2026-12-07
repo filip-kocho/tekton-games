@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tekton Games</title>
+  <meta name="description" content="Tekton Games: play Chronotechnia, Quantum Flux, Rogue Miners, The Mirrors and Tides of Ruin in your browser.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="hub/emblem.png" type="image/png">
+  <link rel="stylesheet" href="hub/hub.css">
+</head>
+<body>
+  <header class="top">
+    <h1><img class="logo" src="hub/logo.png" alt="Tekton Games"></h1>
+    <p class="sub">Pick a game to play</p>
+  </header>
+
+  <p id="notice" class="notice" role="status" hidden></p>
+
+  <main id="grid" class="grid" aria-label="Games"></main>
+
+  <footer class="foot">
+    Each game opens in its own browser tab.
+    <span class="only-local">Close the launcher window to stop all games.</span>
+    <span class="only-online">Saved games stay in this browser.</span>
+  </footer>
+
+  <dialog id="info" class="info" aria-label="About the game"></dialog>
+
+  <script src="hub/games.js"></script>
+  <script src="hub/hub.js"></script>
+</body>
+</html>
