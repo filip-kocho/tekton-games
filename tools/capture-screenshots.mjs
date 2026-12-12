@@ -21,6 +21,7 @@ const STEPS = {
   "rogue-miners": ["PLAY", "START PLAYING", "DRAW & ROLL"],
   "the-mirrors": ["Enter the castle →", { scroll: 520 }],
   "tides-of-ruin": ["Start New Game"],
+  hesperia: ["Start expedition ▶", "OK", "Begin turn ▶"],
 };
 
 const only = process.argv[2];

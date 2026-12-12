@@ -38,12 +38,14 @@ h1 { margin: 0; line-height: 0; }
   text-transform: uppercase;
 }
 
+/* Columns divide the six games evenly: 6, 3 + 3, 2 + 2 + 2, or 1 per row. */
 .grid {
+  --cols: 6;
   flex: 1;
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 228px));
   justify-content: center;
-  align-content: flex-start;
+  align-content: start;
   gap: clamp(16px, 2vw, 28px);
   padding: 28px clamp(20px, 5vw, 64px);
   max-width: 1600px;
@@ -53,8 +55,6 @@ h1 { margin: 0; line-height: 0; }
 
 .game {
   --accent: #fff;
-  flex: 0 1 228px;
-  min-width: 190px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -128,6 +128,10 @@ button:focus-visible { outline: 2px solid var(--accent, #fff); outline-offset: 3
 .game.offline .game-open { cursor: not-allowed; opacity: 0.55; }
 .game.offline .play { background: #555; color: #ddd; }
 .game.offline:hover { transform: none; box-shadow: none; border-color: var(--line); }
+
+@media (max-width: 1360px) { .grid { --cols: 3; } }
+@media (max-width: 760px) { .grid { --cols: 2; } }
+@media (max-width: 480px) { .grid { --cols: 1; } }
 
 .notice {
   max-width: 900px;
