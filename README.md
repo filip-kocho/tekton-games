@@ -1,6 +1,6 @@
 # Tekton Games
 
-One page for all five Tekton Games — **Chronotechnia**, **Quantum Flux**, **Rogue Miners**, **The Mirrors** and **Tides of Ruin**.
+One page for all six Tekton Games — **Chronotechnia**, **Quantum Flux**, **Rogue Miners**, **The Mirrors**, **Tides of Ruin** and **Hesperia**.
 
 **Play online:** https://filip-kocho.github.io/tekton-games/
 
@@ -21,7 +21,7 @@ Needs [Node.js](https://nodejs.org) and [Git](https://git-scm.com).
 | --- | --- |
 | `index.html`, `hub/` | The hub page: logo, game icons, info windows and screenshots |
 | `hub/games.js` | The game list — names, stories, screenshots, web addresses and local ports |
-| `tools/server.mjs` | Local server: the hub on port 4400, each game on its own port (4401–4405) |
+| `tools/server.mjs` | Local server: the hub on port 4400, each game on its own port (4401–4406) |
 | `tools/build-games.mjs` | Downloads the games into `games/` and builds the ones that need it |
 | `tools/capture-screenshots.mjs` | Takes new screenshots for the info windows (games must be running) |
 | `tools/make-logo-assets.ps1` | Makes the logo, tab icon and shortcut icon from `hub/logo-source.webp` |

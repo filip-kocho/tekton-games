@@ -159,6 +159,37 @@ window.TEKTON_GAMES = {
         { "src": "hub/shots/tides-of-ruin-2.jpg", "caption": "The island board with Forest, Mountain, Shore and Ocean" },
         { "src": "hub/shots/tides-of-ruin-1.jpg", "caption": "Set up the island" }
       ]
+    },
+    {
+      "id": "hesperia",
+      "title": "Hesperia",
+      "tagline": "Explore unknown lands for golden apples",
+      "repo": "https://github.com/filip-kocho/Hesperia",
+      "folder": "Hesperia",
+      "root": ".",
+      "entry": "/",
+      "web": "https://filip-kocho.github.io/Hesperia/",
+      "port": 4406,
+      "icon": "hub/icons/hesperia.svg",
+      "accent": "#e8b93a",
+      "players": "2–6 players",
+      "genre": "Tile laying · Exploration",
+      "motto": "Beyond the last map lies the Garden.",
+      "story": [
+        "The old sea charts end at a ring of fog, and beyond it, the sailors say, lies the Garden of the Hesperides, where trees bear apples of pure gold. For a hundred years no one who sailed past the fog came back to prove them wrong.",
+        "Now the King has issued a decree. Explorer companies are to cross into the Unknown World, chart every coast and forest, raise camps and harbours, and bring the golden apples home. The one who returns with the greatest glory will have their name painted on the edge of every map, right where the old world used to end."
+      ],
+      "about": "Draw land tiles and rotate them to grow the map of the Unknown World. Move your explorers over land and your ships over sea, gather fish, wood, stone and metal, and build camps, markets, harbours and wonders. Follow royal decrees, survive events, find treasures and collect golden apples from the island at the centre. Season by season, year by year, race for prestige: the most wins, and every extra apple is worth more than the last.",
+      "highlights": [
+        "A new hex-tile world every game, laid as you explore",
+        "Explorers on land, ships at sea",
+        "Decrees, events, treasures and skills: 140 cards",
+        "Golden apples score more the more you collect"
+      ],
+      "shots": [
+        { "src": "hub/shots/hesperia-2.jpg", "caption": "The Unknown World takes shape" },
+        { "src": "hub/shots/hesperia-1.jpg", "caption": "Prepare the expedition" }
+      ]
     }
   ]
 };
