@@ -38,23 +38,24 @@ h1 { margin: 0; line-height: 0; }
   text-transform: uppercase;
 }
 
-/* Columns divide the six games evenly: 6, 3 + 3, 2 + 2 + 2, or 1 per row. */
+/* Cards have a fixed width and every row is centred, so any number of games looks tidy.
+   Up to 4 per row; on very wide screens all seven fit in one row (see the media query below). */
 .grid {
-  --cols: 6;
   flex: 1;
-  display: grid;
-  grid-template-columns: repeat(var(--cols), minmax(0, 228px));
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  align-content: start;
+  align-content: flex-start;
   gap: clamp(16px, 2vw, 28px);
   padding: 28px clamp(20px, 5vw, 64px);
-  max-width: 1600px;
+  max-width: 1150px;
   width: 100%;
   margin: 0 auto;
 }
 
 .game {
   --accent: #fff;
+  width: 228px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -129,9 +130,7 @@ button:focus-visible { outline: 2px solid var(--accent, #fff); outline-offset: 3
 .game.offline .play { background: #555; color: #ddd; }
 .game.offline:hover { transform: none; box-shadow: none; border-color: var(--line); }
 
-@media (max-width: 1360px) { .grid { --cols: 3; } }
-@media (max-width: 760px) { .grid { --cols: 2; } }
-@media (max-width: 480px) { .grid { --cols: 1; } }
+@media (min-width: 1895px) { .grid { max-width: none; } }
 
 .notice {
   max-width: 900px;

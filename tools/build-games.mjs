@@ -1,4 +1,4 @@
-// Gets the five games ready to play in the browser, always from the latest commit on GitHub.
+// Gets the games ready to play in the browser, always from the latest commit on GitHub.
 //   node tools/build-games.mjs           download the newest version of each game, rebuild the ones that changed
 //   node tools/build-games.mjs --offline skip the download and use what is already here
 //   node tools/build-games.mjs --force   rebuild every game even if nothing changed

@@ -190,6 +190,43 @@ window.TEKTON_GAMES = {
         { "src": "hub/shots/hesperia-2.jpg", "caption": "The Unknown World takes shape" },
         { "src": "hub/shots/hesperia-1.jpg", "caption": "Prepare the expedition" }
       ]
+    },
+    {
+      "id": "sephturica",
+      "title": "Sephturica",
+      "tagline": "Claim the Thrones of the Seven Nexuses",
+      "repo": "https://github.com/filip-kocho/Sephturica",
+      "folder": "Sephturica",
+      "root": ".",
+      "entry": "/",
+      "web": "https://filip-kocho.github.io/Sephturica/",
+      "port": 4407,
+      "icon": "hub/icons/sephturica.svg",
+      "accent": "#dc7dff",
+      "players": "2–4 players",
+      "genre": "Bag building · Area control",
+      "motto": "Seven thrones. One light to claim.",
+      "story": [
+        "At the heart of Sephturica stands a spire of violet light, and around it lie seven Realms, each with a Nexus at its centre. While the Nexuses slept, the Realms lived in peace. Then, in a single night, all seven awoke, and seven empty thrones began to call.",
+        "Seven Heroes heard them. Each raises a Tower of living hexes, stone upon stone, and whispers to The Primal for beasts older than the mountains: hounds of cinder, gryphons of dawn, a kraken pale as the moon. But the Tower gives its greatest power only to those who dare to sacrifice what they have built, and the light of the spire remembers every price that was paid."
+      ],
+      "about": "Choose a Hero and draw hex tiles from your bag. Build them into your 3-2-1 Nexus Tower, where each tile acts at once, then march armies, place Spies and rent Monsters from The Primal. Sacrifice tiles in an Ascension Rite to open the Conclave and buy stronger ones. Win battles for Sigils, or hold enough Nexuses until your next turn, to take the throne.",
+      "highlights": [
+        "Seven Heroes, each with their own die, ability and signature hexes",
+        "A 3D map of seven Realms, with armies, Spies and Monsters",
+        "Build your Tower, then choose what to sacrifice",
+        "Play against friends or the computer, in three game lengths"
+      ],
+      "shots": [
+        {
+          "src": "hub/shots/sephturica-2.jpg",
+          "caption": "The seven Realms and their Nexuses"
+        },
+        {
+          "src": "hub/shots/sephturica-1.jpg",
+          "caption": "The Heroes look toward the spire"
+        }
+      ]
     }
   ]
 };

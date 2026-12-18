@@ -22,6 +22,7 @@ const STEPS = {
   "the-mirrors": ["Enter the castle →", { scroll: 520 }],
   "tides-of-ruin": ["Start New Game"],
   hesperia: ["Start expedition ▶", "OK", "Begin turn ▶"],
+  sephturica: ["Begin"],
 };
 
 const only = process.argv[2];
