@@ -227,6 +227,43 @@ window.TEKTON_GAMES = {
           "caption": "The Heroes look toward the spire"
         }
       ]
+    },
+    {
+      "id": "cardice",
+      "title": "Cardice",
+      "tagline": "Command the Ages of Power",
+      "repo": "https://github.com/filip-kocho/cardice",
+      "folder": "cardice",
+      "root": ".",
+      "entry": "/",
+      "web": "https://filip-kocho.github.io/cardice/",
+      "port": 4408,
+      "icon": "hub/icons/cardice.svg",
+      "accent": "#ff9d5c",
+      "players": "1–2 players",
+      "genre": "Dice · Card strategy",
+      "motto": "Who will command the Ages of Power?",
+      "story": [
+        "Before kingdoms, before magic, before the rise of civilization, there was the Cardice: an ancient crystalline mystery whose power shaped the world. From its energy emerged four fundamental powers: Strength, Knowledge, Creation and Unity.",
+        "As civilizations flourished, these powers evolved. New alliances gave birth to Machines, Beasts and Alchemists, and when the three fundamental forces were united, the Warlords emerged, seeking dominion over all that had been created. Now, across three Ages, eight powers compete to shape the destiny of the world, and history remembers those who shape it."
+      ],
+      "about": "Roll red, blue and yellow dice and spend them to recruit cards from a shared market and summon them to your side. The dice you summon a card with decide how long it stays, so every roll is a choice between power now and time later. Place dice to attack, defend, cast spells and build. After three Ages of eight rounds, the player with the most Glory wins.",
+      "highlights": [
+        "Eight powers, from Workers and Knights to Beasts and Warlords",
+        "Dice are your currency, your weapons and your time",
+        "Illustrated cards that grow stronger across three Ages",
+        "Play the computer, or a friend on the same screen"
+      ],
+      "shots": [
+        {
+          "src": "hub/shots/cardice-2.jpg",
+          "caption": "The market, the dice and both players' boards"
+        },
+        {
+          "src": "hub/shots/cardice-1.jpg",
+          "caption": "Eight powers around the Cardice"
+        }
+      ]
     }
   ]
 };

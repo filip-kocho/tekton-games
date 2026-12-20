@@ -39,7 +39,7 @@ h1 { margin: 0; line-height: 0; }
 }
 
 /* Cards have a fixed width and every row is centred, so any number of games looks tidy.
-   Up to 4 per row; on very wide screens all seven fit in one row (see the media query below). */
+   Up to 4 per row. */
 .grid {
   flex: 1;
   display: flex;
@@ -130,7 +130,6 @@ button:focus-visible { outline: 2px solid var(--accent, #fff); outline-offset: 3
 .game.offline .play { background: #555; color: #ddd; }
 .game.offline:hover { transform: none; box-shadow: none; border-color: var(--line); }
 
-@media (min-width: 1895px) { .grid { max-width: none; } }
 
 .notice {
   max-width: 900px;

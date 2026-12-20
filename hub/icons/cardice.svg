@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".52" r=".72"><stop offset="0" stop-color="#7a4a12"/><stop offset=".45" stop-color="#2c1a1c"/><stop offset="1" stop-color="#0d0a14"/></radialGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d5a6e"/><stop offset="1" stop-color="#3d2f45"/></linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e2438"/><stop offset="1" stop-color="#17111f"/></linearGradient>
+    <linearGradient id="right" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#45344a"/><stop offset="1" stop-color="#1f1728"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+    <clipPath id="c"><rect width="256" height="256" rx="56"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="256" height="256" fill="url(#bg)"/>
+    <!-- the eight powers -->
+    <g id="rays" fill="none" stroke-width="9" stroke-linecap="round">
+      <path d="M128 128Q70 92-6 84" stroke="#b9b3c4"/><path d="M128 128Q96 64 44-6" stroke="#f0493a"/>
+      <path d="M128 128Q160 64 212-6" stroke="#3f9dff"/><path d="M128 128Q186 92 262 84" stroke="#ffc933"/>
+      <path d="M128 128Q186 164 262 172" stroke="#e9dccb"/><path d="M128 128Q160 192 212 262" stroke="#ff7a22"/>
+      <path d="M128 128Q96 192 44 262" stroke="#a95cf0"/><path d="M128 128Q70 164-6 172" stroke="#69cf3a"/>
+    </g>
+    <use href="#rays" filter="url(#glow)"/>
+    <path d="M128 52l68 38v78l-68 40-68-40V90z" fill="#ffb52e" filter="url(#glow)"/>
+    <g stroke="#ffcf63" stroke-width="4" stroke-linejoin="round">
+      <path d="M128 52l68 38-68 38-68-38z" fill="url(#top)"/>
+      <path d="M60 90l68 38v80l-68-40z" fill="url(#left)"/>
+      <path d="M196 90l-68 38v80l68-40z" fill="url(#right)"/>
+    </g>
+    <g fill="#ffd76a">
+      <ellipse cx="128" cy="90" rx="11" ry="6.5"/>
+      <ellipse cx="76" cy="118" rx="6" ry="8.5"/><ellipse cx="94" cy="149" rx="6" ry="8.5"/><ellipse cx="112" cy="180" rx="6" ry="8.5"/>
+      <ellipse cx="180" cy="118" rx="6" ry="8.5"/><ellipse cx="180" cy="156" rx="6" ry="8.5"/><ellipse cx="144" cy="140" rx="6" ry="8.5"/><ellipse cx="144" cy="178" rx="6" ry="8.5"/>
+    </g>
+  </g>
+</svg>
