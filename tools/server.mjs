@@ -9,6 +9,9 @@ import path from "node:path";
 import { exec } from "node:child_process";
 import { ROOT, config } from "./config.mjs";
 
+// Only this computer can connect, unless HOST says otherwise (the Docker package sets it).
+const HOST = process.env.HOST || "127.0.0.1";
+
 const TYPES = {
   ".html": "text/html; charset=utf-8", ".htm": "text/html; charset=utf-8",
   ".js": "text/javascript; charset=utf-8", ".mjs": "text/javascript; charset=utf-8",
@@ -70,7 +73,7 @@ function listen(port, handler, label) {
       else console.error(`  ! ${label}: ${err.message}`);
       resolve(false);
     });
-    server.listen(port, "127.0.0.1", () => resolve(true));
+    server.listen(port, HOST, () => resolve(true));
   });
 }
 
