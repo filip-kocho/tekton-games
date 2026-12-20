@@ -18,7 +18,7 @@ jobs:
     env:
       IMAGE: ghcr.io/filip-kocho/tekton-games
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Build
         run: docker build -t "$IMAGE:latest" .
@@ -37,12 +37,23 @@ jobs:
           docker rm -f tekton
 
       - name: Publish the package
+        env:
+          TOKEN: ${{ github.token }}
         run: |
-          echo "${{ github.token }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
-          docker push "$IMAGE:latest"
+          # Try three times, and show the reason on the run page if it still fails.
+          try() {
+            for i in 1 2 3; do
+              if out=$("$@" 2>&1); then echo "$out" | tail -3; return 0; fi
+              echo "$out" | tail -5; sleep 5
+            done
+            echo "::error::$(echo "$out" | tail -1)"; return 1
+          }
+          login() { echo "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin; }
+          try login
+          try docker push "$IMAGE:latest"
           if [ "$GITHUB_REF_TYPE" = tag ]; then
             docker tag "$IMAGE:latest" "$IMAGE:${GITHUB_REF_NAME#v}"
-            docker push "$IMAGE:${GITHUB_REF_NAME#v}"
+            try docker push "$IMAGE:${GITHUB_REF_NAME#v}"
           fi
 
       - name: Create the release
