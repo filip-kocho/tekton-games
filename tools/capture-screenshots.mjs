@@ -23,7 +23,7 @@ const STEPS = {
   "tides-of-ruin": ["Start New Game"],
   hesperia: ["Start expedition ▶", ".seatpick", "OK"],
   sephturica: ["Play", "Start", { wait: 2000 }],
-  cardice: ["Start game"],
+  cardice: ["Start game", { wait: 12000 }], // the computer may play first
 };
 
 // Steps to take before the start-screen shot, for games that open with an intro.

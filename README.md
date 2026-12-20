@@ -80,6 +80,6 @@ Found a bug or have an idea? [Open an issue](https://github.com/filip-kocho/tekt
 
 ## Credits and license
 
-Music and sound credits are listed in each game's repository.
+Music, sound and picture credits are listed in each game's repository. The card pictures in Cardice are free works by other artists: see its [picture credits](https://github.com/filip-kocho/cardice/blob/main/assets/art/CREDITS.txt).
 
-Game design, rules and artwork © Filip Kochoski. All rights reserved. You are welcome to play; please ask before reusing or redistributing any part of it.
+Game design, rules and all other artwork © Filip Kochoski. All rights reserved. You are welcome to play; please ask before reusing or redistributing any part of it.
